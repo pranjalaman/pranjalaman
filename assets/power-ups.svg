@@ -19,22 +19,22 @@
   
       <text x="36" y="92" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" fill="#ffffff">Python</text>
       <rect x="180" y="78" width="620" height="18" rx="9" fill="#21262d"/>
-      <rect x="180" y="78" width="164.6875" height="18" rx="9" fill="#3572A5"/>
-      <text x="844" y="92" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">17%</text>
+      <rect x="180" y="78" width="157.46031746031744" height="18" rx="9" fill="#3572A5"/>
+      <text x="844" y="92" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">16%</text>
       <text x="36" y="130" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" fill="#ffffff">TypeScript</text>
       <rect x="180" y="116" width="620" height="18" rx="9" fill="#21262d"/>
       <rect x="180" y="116" width="620" height="18" rx="9" fill="#3178c6"/>
-      <text x="844" y="130" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">64%</text>
+      <text x="844" y="130" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">63%</text>
       <text x="36" y="168" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" fill="#ffffff">JavaScript</text>
       <rect x="180" y="154" width="620" height="18" rx="9" fill="#21262d"/>
-      <rect x="180" y="154" width="135.625" height="18" rx="9" fill="#f1e05a"/>
-      <text x="844" y="168" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">14%</text>
+      <rect x="180" y="154" width="157.46031746031744" height="18" rx="9" fill="#f1e05a"/>
+      <text x="844" y="168" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">16%</text>
       <text x="36" y="206" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" fill="#ffffff">CSS</text>
       <rect x="180" y="192" width="620" height="18" rx="9" fill="#21262d"/>
-      <rect x="180" y="192" width="38.75" height="18" rx="9" fill="#563d7c"/>
+      <rect x="180" y="192" width="39.36507936507936" height="18" rx="9" fill="#563d7c"/>
       <text x="844" y="206" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">4%</text>
       <text x="36" y="244" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" fill="#ffffff">HTML</text>
       <rect x="180" y="230" width="620" height="18" rx="9" fill="#21262d"/>
-      <rect x="180" y="230" width="9.6875" height="18" rx="9" fill="#e34c26"/>
+      <rect x="180" y="230" width="9.84126984126984" height="18" rx="9" fill="#e34c26"/>
       <text x="844" y="244" text-anchor="end" font-family="'Courier New',Courier,ui-monospace,monospace" font-size="14" font-weight="700" fill="#ffffff">1%</text>
 </svg>
